@@ -1,0 +1,28 @@
+# Secrets and local config — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Visitor / personal data exports
+exports/
+submissions/
+signups/
+*.csv
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
